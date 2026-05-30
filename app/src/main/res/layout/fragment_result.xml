@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/background_beige">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/result_title"
+            style="@style/CesizenTitle"
+            android:text="Résultat"
+            android:layout_marginBottom="16dp"/>
+
+        <LinearLayout
+            android:id="@+id/result_box"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_zen"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:id="@+id/result_score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/primary_blue_dark"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/result_level"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/accent_eucalyptus"
+                android:textSize="18sp"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/result_advice_title"
+            style="@style/CesizenSubtitle"
+            android:text="Conseils personnalisés"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:id="@+id/advice_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <Button
+            android:id="@+id/btn_retry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Refaire un diagnostic"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_button_zen"
+            android:textColor="@color/text_light"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,32 @@
+<resources>
+
+    <!-- Bouton zen -->
+    <style name="CesizenButton" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/bg_button_zen</item>
+        <item name="android:textColor">@color/text_light</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <!-- Carte zen -->
+    <style name="CesizenCard" parent="Widget.Material3.CardView">
+        <item name="android:background">@color/background_light</item>
+        <item name="android:foreground">@color/divider_gray</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+
+    <!-- Titres -->
+    <style name="CesizenTitle">
+        <item name="android:textColor">@color/primary_blue_dark</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Sous-titres -->
+    <style name="CesizenSubtitle">
+        <item name="android:textColor">@color/primary_blue_dark</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+</resources>

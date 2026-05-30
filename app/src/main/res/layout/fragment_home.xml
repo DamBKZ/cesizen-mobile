@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/background_beige">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/home_title"
+            style="@style/CesizenTitle"
+            android:text="Bienvenue"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Carte Diagnostic -->
+        <LinearLayout
+            android:id="@+id/card_diagnostic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_zen"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Diagnostic"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_blue_dark"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Évaluez votre niveau de stress"
+                android:textColor="@color/text_dark"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Carte Informations -->
+        <LinearLayout
+            android:id="@+id/card_information"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_zen"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Informations"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_blue_dark"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Articles, conseils et ressources"
+                android:textColor="@color/text_dark"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Carte Profil -->
+        <LinearLayout
+            android:id="@+id/card_profile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bg_card_zen">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mon profil"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_blue_dark"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gérez vos informations personnelles"
+                android:textColor="@color/text_dark"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
